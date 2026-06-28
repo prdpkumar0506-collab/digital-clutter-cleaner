@@ -1,6 +1,9 @@
 # Digital Clutter Cleaner
 
+![Digital Clutter Cleaner Banner](assets/cover_page_banner.png)
+
 A multi-agent AI assistant built with the Google Agent Development Kit (ADK 2.0) and Model Context Protocol (MCP) to analyze folder clutter, detect large duplicate files, scan for newsletter emails, and execute safe cleanup workflows with human approval.
+
 
 ## Prerequisites
 
@@ -124,3 +127,8 @@ graph TD
    ```
 
 ⚠️ NEVER push .env to GitHub. Your API key will be exposed publicly.
+
+## Demo Script
+
+The spoken narration script for demonstrating this project is located in [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt).
+

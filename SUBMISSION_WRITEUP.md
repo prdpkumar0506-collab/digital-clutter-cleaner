@@ -1,11 +1,15 @@
 # Submission Writeup: Digital Clutter Cleaner
 
+![Digital Clutter Cleaner Banner](assets/cover_page_banner.png)
+
 ## Problem Statement
 In modern digital life, users build up massive amounts of "digital clutter" across their local computers and email accounts. This includes bloated temporary download folders, forgotten duplicate installers, and hundreds of subscription newsletters. Cleaning this up manually is tedious, while fully automated tools risk deleting important documents or unsubscribing from critical emails. The **Digital Clutter Cleaner** solves this by providing a secure, intelligent, multi-agent workflow that inspects directory structures and email boxes, analyzes clutter, suggests a structured plan, and requires human approval before executing any destructive operations.
 
 ---
 
 ## Solution Architecture
+
+![Digital Clutter Cleaner Architecture Diagram](assets/architecture_diagram.png)
 
 ```mermaid
 graph TD
